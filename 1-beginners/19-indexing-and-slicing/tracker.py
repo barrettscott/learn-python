@@ -3,5 +3,5 @@ def short_name(item):
         return item[:12] + "..."
     return item
 
-print(short_name("Coffee"))
 print(short_name("Birthday present for Mom"))
+print(short_name("Coffee"))
