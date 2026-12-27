@@ -1,0 +1,12 @@
+print("Welcome to the Guessing Game!")
+print("I'm thinking of a number from 1 to 100.")
+print("Can you guess it?")
+secret = 37
+guess = int(input("Your guess: "))
+while guess != secret:
+    if guess > secret:
+        print("Too high!")
+    else:
+        print("Too low!")
+    guess = int(input("Your guess: "))
+print("Correct!")
