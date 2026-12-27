@@ -10,7 +10,7 @@ for count in range(1, 8):
         print("It has to be from 1 to 100.")
         guess = int(input(f"Guess {count} of 7: "))
     if guess == secret:
-        print(f"You got it in {count} guesses!")
+        print(f"You got it on guess {count}!")
         break
     elif guess > secret:
         print("Too high!")

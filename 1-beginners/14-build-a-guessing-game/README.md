@@ -41,7 +41,7 @@ def play_game():
     for count in range(1, 8):
         guess = get_guess(count)
         if guess == secret:
-            print(f"You got it in {count} guesses!")
+            print(f"You got it on guess {count}!")
             break
         show_hint(guess, secret)
     if guess != secret:
