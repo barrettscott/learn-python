@@ -2,9 +2,9 @@
 
 To copy the code, click a file, then click the copy button at the top right of the code.
 
-You start this video with an empty file.
+You start this video with a new file called `counts.py`.
 
-- [tracker.py](tracker.py): the code at the end of the video
+- [counts.py](counts.py): the code at the end of the video
 - [try_it_solution.py](try_it_solution.py): the solution to the "try it" exercise
 
 **Try it:** Make a file called `votes.py` that counts the votes in a list, and prints how many each one got.

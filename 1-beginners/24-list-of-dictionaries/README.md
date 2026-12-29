@@ -2,8 +2,7 @@
 
 To copy the code, click a file, then click the copy button at the top right of the code.
 
-You start this video with an empty file.
-
+- [tracker_start.py](tracker_start.py): the code at the start of the video
 - [tracker.py](tracker.py): the code at the end of the video
 - [try_it_solution.py](try_it_solution.py): the solution to the "try it" exercise
 

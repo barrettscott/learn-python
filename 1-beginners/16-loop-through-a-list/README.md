@@ -19,6 +19,6 @@ for number in numbers:
 print(evens)
 ```
 
-- A number is even if there is nothing left over when you divide it by 2, so `number % 2` is 0.
+- `%` gives you what is left over after you divide. A number is even if there is nothing left over when you divide it by 2, so `number % 2` is 0.
 - `evens` starts at 0, before the loop.
 - It only goes up when the number is even, so 4, 10, and 8 give you 3.
