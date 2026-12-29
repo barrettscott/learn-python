@@ -1,5 +1,5 @@
 def short_name(item):
-    if len(item) > 12:
+    if len(item) > 15:
         return item[:12] + "..."
     return item
 

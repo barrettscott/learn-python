@@ -4,5 +4,5 @@ category = input("Category: ").strip().lower()
 
 expense = {"item": item, "price": price, "category": category}
 print(expense["item"])
-print(expense["price"])
+print(f"${expense['price']:.2f}")
 print(expense["category"])

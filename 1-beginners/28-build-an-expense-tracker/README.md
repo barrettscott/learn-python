@@ -18,7 +18,7 @@ categories = ("food", "car", "fun", "other")
 budget = 100
 
 def get_category():
-    category = input("Category: ").strip().lower()
+    category = input("Category (food, car, fun, other): ").strip().lower()
     if category in categories:
         return category
     return "other"
@@ -47,7 +47,7 @@ def price_of(expense):
     return expense["price"]
 
 def short_name(item):
-    if len(item) > 12:
+    if len(item) > 15:
         return item[:12] + "..."
     return item
 
