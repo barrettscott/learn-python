@@ -1,0 +1,5 @@
+try:
+    age = int(input("Age: "))
+    print(f"Next year, you'll be {age + 1}.")
+except ValueError:
+    print("Type a number, like 30.")
